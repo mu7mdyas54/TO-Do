@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    background: url("img/bg.png");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Tajawal", sans-serif;
+}
+
+h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.card {
+    width: 80%;
+    max-width: 1000px;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    border-radius: 35px;
+
+    backdrop-filter: blur(10px);
+}
+
+.input-container {
+    margin-top: 30px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+}
+
+#task {
+    font-family: "Tajawal", sans-serif;
+
+    width: 100%;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    border: 0;
+    outline: 0;
+
+    padding: 10px 15px;
+
+    border-radius: 15px;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+#task::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+#add-task-btn {
+    background: rgba(255, 255, 255, 0.1);
+
+    border: 0;
+
+    width: 43px;
+    height: 43px;
+
+    border-radius: 15px;
+
+    font-size: 1.6rem;
+
+    color: rgba(255, 255, 255, 0.7);
+
+    cursor: pointer;
+}
+
+#add-task-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+#task-container {
+    margin-top: 40px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.todo-container {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    padding: 15px 20px;
+
+    border-radius: 10px;
+
+    color: white;
+}
+
+.task-text {
+    font-size: 18px;
+}
+
+.delete-button {
+    background: transparent;
+
+    border: 0;
+
+    color: white;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    color: #ff6b6b;
+}
+
+.myname {
+    position: fixed;
+    bottom: 15px;
+    color: white;
+    left: 50%;
+    transform: translateX(-50%);
+}
